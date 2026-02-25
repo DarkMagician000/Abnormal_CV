@@ -1,0 +1,53 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyTorch
+*.pth
+*.pt
+save_checkpoints/
+checkpoints/
+
+# Virtual Environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs / Editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Training Logs
+runs/
+logs/
+save_logs/
+save_train_log/
+
+# Dataset / Data / results
+data/
+datasets/
+test_results/
+results/
+*.npz
+*.npy
+*.csv
+*.mp4
+*.gif
+*.jpg
+*.png
+
+# Python Environments
+.env
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
